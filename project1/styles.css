@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+
+.header {
+  background-color: #ffffff;
+  padding: 20px;
+  border-bottom: 3px solid #007bff;
+}
+
+.header h1 {
+  color: #2c3e50;
+}
+
+#intro {
+  color: #007bff;
+  margin-top: 10px;
+}
+
+#about {
+  color: #555;
+  margin-top: 5px;
+}
+
+.content {
+  background-color: #ffffff;
+  padding: 20px;
+  margin-top: 15px;
+}
+
+.content p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.links a {
+  color: blue;
+  text-decoration: none;
+}
+
+.links a:hover {
+  color: red;
+  text-decoration: underline;
+}
+
+.section {
+  background-color: #ffffff;
+  padding: 20px;
+  margin-top: 20px;
+  border: 1px solid #ccc;
+}
+
+.section > h2 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.contact-form label {
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #aaa;
+}
+
+.contact-form button {
+  margin-top: 15px;
+  background-color: #007bff;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background-color: #0056b3;
+}
+
+.pricing-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.pricing-table th {
+  background-color: #007bff;
+  color: white;
+}
+
+.pricing-table th,
+.pricing-table td {
+  border: 1px solid #333;
+  padding: 10px;
+  text-align: center;
+}
+
+.media iframe {
+  margin-top: 10px;
+  border: 2px solid #333;
+}
+
+iframe + h2 {
+  margin-top: 20px;
+}
+
+.media audio {
+  margin-top: 10px;
+}
